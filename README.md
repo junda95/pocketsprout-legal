@@ -8,3 +8,4 @@ Legal documents for Pocket Sprout Studio apps, hosted with GitHub Pages.
 - /mikodiary/privacy-zh-hans.html
 - /forestpicnic/privacy.html
 - /forestpicnic/privacy-zh-hans.html
+- /littlelorry/privacy.html
